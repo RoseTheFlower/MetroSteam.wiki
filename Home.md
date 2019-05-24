@@ -12,4 +12,4 @@ To adjust the default font size for chat messages, locate `.chatWindow` in **fri
 
 ## Troubleshooting
 ### Friends and chat windows are no longer skinned
-This comes from changes to the html cache files of Steam, unrelated to the skin itself. Running [PhantomGamers' patcher](https://github.com/PhantomGamers/EnableNewSteamFriendsSkin/releases) again will solve the issue.
+This comes from changes to the html cache files of Steam, unrelated to the skin itself. Running [PhantomGamers' patcher](https://github.com/PhantomGamers/SteamFriendsPatcher/releases) again will solve the issue.
