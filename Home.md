@@ -8,7 +8,7 @@ Do the same for **libraryroot.custom.css**:
 
 `@import url('https://rosetheflower.github.io/MetroSteam/libraryroot.custom.css');`
 
-Make sure to add the following to either or both files if you have custom.css (see below):
+Make sure to add the following to the file(s) you want to customize if you have custom.css (see below):
 
 `@import url('custom.css');`
 
