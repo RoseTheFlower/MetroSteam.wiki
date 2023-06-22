@@ -1,6 +1,6 @@
 ## Tweaks
 ### Automatic updates
-For automatic updates of the skin from the repository, open **friends.custom.css** found in the Steam\steamui\ folder and replace all its contents with one line:
+For automatic updates of the skin from the repository, open **friends.custom.css** found in the Steam\steamui\ folder and replace all its contents with this line:
 
 `@import url('https://rosetheflower.github.io/MetroSteam/friends.custom.css');`
 
