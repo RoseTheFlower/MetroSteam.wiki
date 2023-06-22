@@ -8,6 +8,10 @@ Do the same for **libraryroot.custom.css**:
 
 `@import url('https://rosetheflower.github.io/MetroSteam/libraryroot.custom.css');`
 
+Make sure to add the following to either or both files if you have custom.css (see below):
+
+`@import url('custom.css');`
+
 ### Accent colors, decals and other tweaks
 The accent color is used primarily for highlights. The default is purple but you can change it to any color. Download **custom.css** and put it next to your skin files, then locate the line that starts with `--focus`. The numbers you will see are RGB color values, so any color can be used but it's recommended to use one of the common Metro colors, such as the ones listed [here](https://colorlib.com/etc/metro-colors/). For example, Magenta would be `255, 0, 151`.
 
