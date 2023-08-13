@@ -20,3 +20,6 @@ It's also possible to add decals for the backgrounds, tweak some options or modi
 
 ### Chat font size
 To adjust the default font size for chat messages, locate `--chatfont` in **friends.custom.css** and change the numerical value in pixels.
+
+### Your own code
+If you want to modify any of my code or add your own, simply add it at the bottom of **custom.css** and use `!important` if you must override. Add `body` before the name of the class if overriding a property already set to `!important` in the main CSS.
