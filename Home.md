@@ -19,7 +19,7 @@ The numbers you will see are RGB color values, so any color can be used but it's
 It's also possible to add decals for the backgrounds, tweak some options or modify many other colors by changing the same file.
 
 ### Chat font size
-To adjust the default font size for chat messages, locate `--chatfont` in **friends.custom.css** and change the numerical value in pixels.
+To adjust the default font size for chat messages, copy the line that starts with `--chatfont` in friends.custom.css, paste it to **custom.css** and change the numerical value in pixels.
 
 ### Your own code (advanced)
 If you want to modify any of my code or add your own, simply add it at the bottom of **custom.css** and use `!important` if you must override. Also add `body` before the name of the class if overriding a property already set to `!important` in the main CSS.
