@@ -4,7 +4,7 @@ For automatic updates of the skin from the repository, open **friends.custom.css
 
 `@import url('https://rosetheflower.github.io/MetroSteam/friends.custom.css');`
 
-Do the same for **libraryroot.custom.css**:
+Do the same for **libraryroot.custom.css** (and any other .css files):
 
 `@import url('https://rosetheflower.github.io/MetroSteam/libraryroot.custom.css');`
 
